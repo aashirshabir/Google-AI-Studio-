@@ -1,0 +1,6 @@
+{
+  "name": "Battery Health Monitor",
+  "description": "A comprehensive Android-themed battery health diagnostics and optimization utility that integrates with the live client Battery Status API and offers full diagnostic scanning and power-saving simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
